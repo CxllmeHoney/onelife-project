@@ -100,7 +100,7 @@ export default function Home() {
 
       <section className="bg-white p-6 rounded-xl shadow-sm border">
         <h2 className="text-xl font-bold mb-4">4. Custom Styling</h2>
-        <div style={{ backgroundColor: 'skyblue', color: 'white', padding: '1.5rem', borderRadius: '0.5rem', fontWeight: 'bold' }}>Custom Style Component</div>
+        <div style={{ backgroundColor: 'skyblue', color: 'white', padding: '1.5rem', borderRadius: '0.5rem', fontWeight: 'bold' }}>Hello</div>
       </section>
 
       <section className="bg-white p-6 rounded-xl shadow-sm border">
