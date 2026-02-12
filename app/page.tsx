@@ -73,7 +73,7 @@ export default function Home() {
   }
 
   return (
-    <main className="min-h-screen py-10 px-4 md:px-8 max-w-5xl mx-auto space-y-12 bg-gray-50 text-gray-900">
+    <main className="min-h-screen py-10 px-4 md:px-8 max-w-5xl mx-auto space-y-12 bg-white text-black">
       <header className="text-center border-b pb-6">
         <h1 className="text-3xl font-extrabold tracking-tight">Onelife group holding</h1>
       </header>
